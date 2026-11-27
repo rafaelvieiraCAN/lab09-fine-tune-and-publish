@@ -28,3 +28,7 @@ Own Messages Accuracy: 95.00%
 
 The dataset was synthetically generated and may not fully represent real customer support messages.
 ```
+Space: none, fallback used
+
+Reason:
+Local Gradio application was used to demonstrate the published model functionality.
