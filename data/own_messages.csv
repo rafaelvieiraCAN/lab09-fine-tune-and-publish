@@ -1,0 +1,44 @@
+text,label
+I was charged twice for a single ride,billing
+My bank statement shows an unexpected bike share fee,billing
+I cancelled my membership but still got billed,billing
+The monthly pass cost is different from the advertised price,billing
+I was charged after returning the bicycle on time,billing
+There is a charge on my account that I do not recognize,billing
+My receipt shows the wrong amount,billing
+The invoice contains rides that were not mine,billing
+Please refund the overcharge from last weekend,billing
+The unlock fee should not have been applied,billing
+
+The brakes barely work on this bike,bike_fault
+The rear tire is completely flat,bike_fault
+The chain came off while riding,bike_fault
+The handlebars feel loose and unsafe,bike_fault
+The seat keeps sliding down,bike_fault
+The front light is not working,bike_fault
+One pedal fell off during my trip,bike_fault
+The bike makes a loud rattling noise,bike_fault
+The gears refuse to shift properly,bike_fault
+The bicycle pulls to the left when riding,bike_fault
+
+The station near Union Station has no bikes available,station
+The dock would not release a bicycle,station
+The kiosk screen is frozen again,station
+Every docking space was full when I arrived,station
+My bike would not lock into the station,station
+The terminal is not accepting my access code,station
+The station has been empty all morning,station
+The dock light remained red after parking,station
+There are not enough docks at this location,station
+The return station never confirmed my bike return,station
+
+I cannot log in to my account,account
+The password reset email never arrived,account
+Please update the email on my profile,account
+My membership appears expired even though I renewed it,account
+The verification code was never sent to my phone,account
+I want to delete my account permanently,account
+My profile information is incorrect,account
+The mobile app keeps looping at sign in,account
+My student discount has disappeared,account
+I need to change my membership plan,account

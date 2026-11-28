@@ -1,0 +1,5 @@
+method,accuracy
+majority_baseline,0.2917
+tfidf_logistic_regression,0.8875
+distilbert_test,0.9042
+own_messages,0.9500
