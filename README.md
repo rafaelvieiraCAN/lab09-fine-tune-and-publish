@@ -32,3 +32,8 @@ Space: none, fallback used
 
 Reason:
 Local Gradio application was used to demonstrate the published model functionality.
+## Deployment
+
+Space: none, fallback used.
+
+A local Gradio application was used to demonstrate the model because a Hugging Face Space was not deployed. The model is publicly available through the Hugging Face model repository.
